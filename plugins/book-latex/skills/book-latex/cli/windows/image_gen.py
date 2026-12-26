@@ -82,7 +82,7 @@ def generate_image(
         client = genai.Client(api_key=api_key)
 
         response = client.models.generate_content(
-            model="gemini-3-pro-image-preview",
+            model="gemini-3-pro-image",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_modalities=["TEXT", "IMAGE"],
@@ -196,7 +196,7 @@ def edit_image(
         client = genai.Client(api_key=api_key)
 
         response = client.models.generate_content(
-            model="gemini-3-pro-image-preview",
+            model="gemini-3-pro-image",
             contents=[input_image, prompt],
             config=types.GenerateContentConfig(
                 response_modalities=["TEXT", "IMAGE"],
